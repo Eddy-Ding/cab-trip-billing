@@ -1,0 +1,18 @@
+REPORTING PERIOD:
+  From: March 22, 2021
+  To: April 30, 2021
+  Total trips: 1085
+
+FINANCIAL SUMMARY:
+  Original amount billed: $19,967.00
+  Corrected amount: $20,004.25
+  Total adjustment: $-37.25
+
+ERROR TYPE BREAKDOWN:
+  Driver overcharged (wrong total): 5 instance(s), $14.75 overcharge
+  Driver undercharged (wrong total): 2 instance(s), $3.50 undercharge
+  Duplicate student counted in pickup fee: 1 instance(s), $6.00 overcharge
+  Same booking charged multiple times: 1 instance(s), $30.00 overcharge
+  Wrong mileage rate applied: 2 instance(s), $4.50 overcharge
+  Wrong pickup fee applied: 2 instance(s), $9.50 overcharge
+  Under minimum charge: 49 instance(s), $78.50 undercharge

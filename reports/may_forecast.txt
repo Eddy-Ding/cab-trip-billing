@@ -1,0 +1,33 @@
+MAY COST FORECAST
+
+Minneapolis:
+  GENED:
+    Average daily cost: $419.57
+    Historical days operated: 19
+    May forecast: $7,971.75
+  HHM:
+    Average daily cost: $275.49
+    Historical days operated: 19
+    May forecast: $5,234.25
+  SPED:
+    Average daily cost: $60.00
+    Historical days operated: 1
+    May forecast: $60.00
+  Campus Total: $13,266.00
+
+St Paul:
+  GENED:
+    Average daily cost: $174.45
+    Historical days operated: 23
+    May forecast: $4,012.25
+  HHM:
+    Average daily cost: $121.11
+    Historical days operated: 14
+    May forecast: $1,695.50
+  SPED:
+    Average daily cost: $58.43
+    Historical days operated: 17
+    May forecast: $993.25
+  Campus Total: $6,701.00
+
+TOTAL MAY FORECAST: $19,967.00

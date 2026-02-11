@@ -1,0 +1,28 @@
+CAB TRIP DATA - SUMMARY STATISTICS
+
+1. OVERALL TRIP STATISTICS
+Total trips recorded: 1085
+Date range: 03/22/2021 to 04/30/2021
+Total amount billed: $19,967.00
+Average cost per charged trip: $33.45
+
+2. TRIP STATUS BREAKDOWN
+COMPLETED: 980 trips (90.3%) - $17,987.25 billed
+NOSHOW: 105 trips (9.7%) - $1,979.75 billed
+
+No-show rate: 9.7%
+
+3. COST ANALYSIS
+Average charge per trip: $33.45
+Trips charged at $30 minimum: 317 (53.1%)
+
+4. MULTI-STUDENT TRIP EFFICIENCY
+Multi-student bookings: 326 (60.7%)
+Average students per multi-student booking: 2.37
+Cost per student (multi-student): $15.30
+Total savings from consolidation: $13,385.61 (54.2%)
+
+5. PROGRAM DISTRIBUTION
+GENED: 714 trips (65.8%) - $11,984.00 (60.0% of total cost)
+SPED: 79 trips (7.3%) - $1,053.25 (5.3% of total cost)
+HHM: 292 trips (26.9%) - $6,929.75 (34.7% of total cost)

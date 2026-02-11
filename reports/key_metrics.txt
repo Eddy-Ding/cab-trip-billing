@@ -1,0 +1,104 @@
+KEY METRICS FOR CAB PROGRAM MONITORING
+
+METRIC 1: COST PER STUDENT TRIP
+
+GENED: $32.48 per trip
+  By campus:
+    Example Academy Minneapolis: $32.67
+    Example Academy St Paul: $32.10
+SPED: $30.09 per trip
+  By campus:
+    Example Academy St Paul: $30.10
+    Example Academy Minneapolis: $30.00
+HHM: $35.91 per trip
+  By campus:
+    Example Academy Minneapolis: $36.60
+    Example Academy St Paul: $33.91
+
+METRIC 2: NO-SHOW RATE (%)
+
+GENED: 6.3% (45 no-shows)
+  By campus:
+    Example Academy Minneapolis: 8.3% (31 no-shows)
+    Example Academy St Paul: 4.1% (14 no-shows)
+SPED: 7.6% (6 no-shows)
+  By campus:
+    Example Academy St Paul: 7.8% (6 no-shows)
+    Example Academy Minneapolis: 0.0% (0 no-shows)
+HHM: 18.5% (54 no-shows)
+  By campus:
+    Example Academy Minneapolis: 22.3% (54 no-shows)
+    Example Academy St Paul: 0.0% (0 no-shows)
+
+METRIC 3: AVERAGE TRIP DISTANCE (miles)
+
+GENED: 9.27 miles average
+  By campus:
+    Example Academy Minneapolis: 10.88 miles
+    Example Academy St Paul: 6.14 miles
+SPED: 6.23 miles average
+  By campus:
+    Example Academy St Paul: 6.30 miles
+    Example Academy Minneapolis: 5.00 miles
+HHM: 12.61 miles average
+  By campus:
+    Example Academy Minneapolis: 13.65 miles
+    Example Academy St Paul: 9.64 miles
+
+METRIC 4: TRIP VOLUME BY DAY OF WEEK
+
+GENED:
+  Monday: 131 trips (18.3%)
+  Tuesday: 149 trips (20.9%)
+  Wednesday: 133 trips (18.6%)
+  Thursday: 163 trips (22.8%)
+  Friday: 138 trips (19.3%)
+  By campus:
+    Example Academy St Paul:
+      Monday: 54 trips
+      Tuesday: 72 trips
+      Wednesday: 77 trips
+      Thursday: 78 trips
+      Friday: 61 trips
+    Example Academy Minneapolis:
+      Monday: 77 trips
+      Tuesday: 77 trips
+      Wednesday: 56 trips
+      Thursday: 85 trips
+      Friday: 77 trips
+
+SPED:
+  Monday: 17 trips (21.5%)
+  Tuesday: 18 trips (22.8%)
+  Wednesday: 20 trips (25.3%)
+  Thursday: 18 trips (22.8%)
+  Friday: 6 trips (7.6%)
+  By campus:
+    Example Academy St Paul:
+      Monday: 17 trips
+      Tuesday: 18 trips
+      Wednesday: 20 trips
+      Thursday: 16 trips
+      Friday: 6 trips
+    Example Academy Minneapolis:
+      Thursday: 2 trips
+
+HHM:
+  Monday: 61 trips (20.9%)
+  Tuesday: 64 trips (21.9%)
+  Wednesday: 51 trips (17.5%)
+  Thursday: 62 trips (21.2%)
+  Friday: 54 trips (18.5%)
+  By campus:
+    Example Academy St Paul:
+      Monday: 7 trips
+      Tuesday: 9 trips
+      Wednesday: 11 trips
+      Thursday: 12 trips
+      Friday: 11 trips
+    Example Academy Minneapolis:
+      Monday: 54 trips
+      Tuesday: 55 trips
+      Wednesday: 40 trips
+      Thursday: 50 trips
+      Friday: 43 trips
